@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Futbol Club Barcelona</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark custom-navbar">
+        <div class="container">
+
+            <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+                FCB
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Inicio</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Historia del Club</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Trofeos</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Leyendas</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+    </nav>
+
+    <main>
+
+        <!-- Hero -->
+        <section class="hero">
+            <div class="overlay">
+
+                <div class="container text-center">
+
+                    <h1>Futbol Club Barcelona</h1>
+
+                    <p>
+                        més que un club, una família
+                    </p>
+
+                    <img
+                        src="https://upload.wikimedia.org/wikipedia/en/4/47/FC_Barcelona_%28crest%29.svg"
+                        class="logo-barca"
+                        alt="Escudo FC Barcelona">
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- Cards -->
+        <div class="container mt-5 mb-5">
+
+            <div class="row g-4 justify-content-center">
+
+                <!-- Historia -->
+                <div class="col-12 col-sm-6 col-lg-3">
+
+                    <div class="card h-100 shadow">
+
+                        <img
+                            src="img/historia.jpg"
+                            class="card-img-top"
+                            alt="Historia">
+
+                        <div class="card-body">
+
+                            <h5 class="card-title">
+                                Historia del Club
+                            </h5>
+
+                            <p class="card-text">
+                                Descubre los orígenes del FC Barcelona y su evolución a través de los años.
+                            </p>
+
+                            <button class="btn btn-primary w-100"
+                                    onclick="cargarHistoria()">
+                                Leer más
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Trofeos -->
+                <div class="col-12 col-sm-6 col-lg-3">
+
+                    <div class="card h-100 shadow">
+
+                        <img
+                            src="img/trofeos.jpg"
+                            class="card-img-top"
+                            alt="Trofeos">
+
+                        <div class="card-body">
+
+                            <h5 class="card-title">
+                                Trofeos
+                            </h5>
+
+                            <p class="card-text">
+                                Conoce los títulos nacionales e internacionales ganados por el club.
+                            </p>
+
+                            <button class="btn btn-primary w-100"
+                                    onclick="cargarTrofeos()">
+                                Ver títulos
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Leyendas -->
+                <div class="col-12 col-sm-6 col-lg-3">
+
+                    <div class="card h-100 shadow">
+
+                        <img
+                            src="img/leyendasFCB.jpeg"
+                            class="card-img-top"
+                            alt="Leyendas">
+
+                        <div class="card-body">
+
+                            <h5 class="card-title">
+                                Leyendas del Club
+                            </h5>
+
+                            <p class="card-text">
+                                Los jugadores más importantes que marcaron la historia del Barcelona.
+                            </p>
+
+                            <button class="btn btn-primary w-100"
+                                    onclick="cargarLeyendas()">
+                                Conocer leyendas
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Información -->
+                <div class="col-12 col-sm-6 col-lg-3">
+
+                    <div class="card h-100 shadow">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=800"
+                            class="card-img-top"
+                            alt="FC Barcelona">
+
+                        <div class="card-body">
+
+                            <h5 class="card-title">
+                                FC Barcelona
+                            </h5>
+
+                            <p class="card-text">
+                                Uno de los clubes más importantes y exitosos del fútbol mundial.
+                            </p>
+
+                            <a href="https://www.fcbarcelona.com"
+                               target="_blank"
+                               class="btn btn-primary w-100">
+                                Más información
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Información obtenida desde FastAPI -->
+        <section class="container mb-5">
+
+            <div id="contenidoBackend" class="shadow">
+
+                <div class="text-center">
+
+                    <h2 class="mb-3">
+                        Información del FC Barcelona
+                    </h2>
+
+                    <p class="text-muted">
+                        Haz clic en alguno de los botones para consultar la información del servidor.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Futbol Club Barcelona - més que un club</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,286 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    background:#f1f1f1;
+    font-family:Arial, sans-serif;
+    line-height:1.6;
+}
+
+main{
+    flex:1;
+}
+
+/* NAVBAR */
+
+.custom-navbar{
+    background:#001f5b;
+    padding:15px 0;
+}
+
+.navbar-brand{
+    color:white !important;
+    font-size:1.8rem;
+    font-weight:bold;
+}
+
+.nav-link{
+    color:white !important;
+    margin-left:15px;
+}
+
+.nav-link:hover{
+    color:#ffcc00 !important;
+}
+
+/* HERO */
+
+.hero{
+    background:
+    linear-gradient(
+        rgba(0,32,91,.75),
+        rgba(165,0,52,.75)
+    ),
+    url("https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=1600");
+
+    background-size:cover;
+    background-position:center;
+    color:white;
+    text-align:center;
+}
+
+.overlay{
+    padding:90px 20px;
+}
+
+.hero h1{
+    font-size:4rem;
+    font-weight:bold;
+}
+
+.hero p{
+    font-size:1.3rem;
+}
+
+.logo-barca{
+    width:120px;
+    margin-top:25px;
+}
+
+/* CARDS */
+
+.card{
+    border:none;
+    border-radius:15px;
+    overflow:hidden;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    height:220px;
+    object-fit:cover;
+}
+
+.card-title{
+    color:#001f5b;
+    font-weight:bold;
+}
+
+/* BOTONES */
+
+.btn-primary{
+
+    background:#001f5b;
+    border:none;
+
+}
+
+.btn-primary:hover{
+
+    background:#a50034;
+
+}
+
+/* CONTENEDOR DEL BACKEND */
+
+#contenidoBackend{
+
+    background:white;
+
+    padding:35px;
+
+    border-radius:15px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+
+    border-left:8px solid #a50034;
+
+    min-height:220px;
+
+    transition:.3s;
+
+}
+
+#contenidoBackend h2{
+
+    color:#001f5b;
+
+    margin-bottom:20px;
+
+}
+
+#contenidoBackend p{
+
+    font-size:18px;
+
+}
+
+/* FOOTER */
+
+footer{
+
+    background:#001f5b;
+
+    color:white;
+
+    text-align:center;
+
+    padding:20px;
+
+    border-top:5px solid #a50034;
+
+}
+
+/* RESPONSIVE */
+
+@media(max-width:992px){
+
+.hero h1{
+
+font-size:3rem;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.hero h1{
+
+font-size:2.3rem;
+
+}
+
+.logo-barca{
+
+width:90px;
+
+}
+
+}
+
+@media(max-width:576px){
+
+.hero h1{
+
+font-size:1.8rem;
+
+}
+
+.card img{
+
+height:170px;
+
+}
+
+}
+
+/*=========================================
+    BACKEND
+==========================================*/
+
+#contenidoBackend{
+
+    background:#fff;
+
+    padding:35px;
+
+    border-radius:15px;
+
+    border-left:8px solid #A50044;
+
+    min-height:250px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+
+}
+
+#contenidoBackend h2{
+
+    color:#001f5b;
+
+    margin-bottom:25px;
+
+    font-weight:bold;
+
+}
+
+#contenidoBackend h3{
+
+    color:#A50044;
+
+    margin-top:25px;
+
+    font-size:1.4rem;
+
+}
+
+#contenidoBackend p{
+
+    text-align:justify;
+
+}
+
+#contenidoBackend ul{
+
+    margin-top:15px;
+
+}
+
+#contenidoBackend li{
+
+    margin-bottom:10px;
+
+}
+
+.jugador{
+
+    margin-bottom:20px;
+
+    padding:15px;
+
+    background:#f8f9fa;
+
+    border-radius:10px;
+
+    border-left:5px solid #001f5b;
+
+}
+
+.jugador h5{
+
+    color:#001f5b;
+
+    font-weight:bold;
+
+}
